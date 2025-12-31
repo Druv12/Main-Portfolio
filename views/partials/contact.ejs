@@ -1,0 +1,41 @@
+<section id="contact" class="contact">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Get In Touch</span>
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="section-divider"></div>
+            <p class="section-description">I'm actively seeking full-time opportunities in Data Analytics, Cloud Computing, and Software Development. Let's discuss how I can contribute to your team's success.</p>
+        </div>
+        <div class="contact-grid">
+            <a href="mailto:<%= data.personal.email %>" class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Email</h3>
+                <p><%= data.personal.email %></p>
+                <span class="contact-action">Send Message <i class="fas fa-arrow-right"></i></span>
+            </a>
+            <a href="tel:<%= data.personal.phone %>" class="contact-card">
+                <div class="contact-icon phone">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <h3>Phone</h3>
+                <p><%= data.personal.phone %></p>
+                <span class="contact-action">Call Now <i class="fas fa-arrow-right"></i></span>
+            </a>
+            <a href="<%= data.personal.linkedin %>" target="_blank" class="contact-card">
+                <div class="contact-icon linkedin">
+                    <i class="fab fa-linkedin"></i>
+                </div>
+                <h3>LinkedIn</h3>
+                <p>linkedin.com/in/druv-mishra</p>
+                <span class="contact-action">View Profile <i class="fas fa-arrow-right"></i></span>
+            </a>
+        </div>
+        <div class="additional-links">
+            <a href="<%= data.personal.github %>" target="_blank" class="github-link">
+                <i class="fab fa-github"></i> View GitHub Profile
+            </a>
+        </div>
+    </div>
+</section>

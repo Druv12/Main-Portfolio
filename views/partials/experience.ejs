@@ -1,0 +1,42 @@
+<section id="experience" class="experience">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Career Journey</span>
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="section-divider"></div>
+            <p class="section-description">Hands-on internship experience with leading organizations in cloud computing and business intelligence</p>
+        </div>
+        <div class="experience-timeline">
+            <% data.experiences.forEach(exp => { %>
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-title-section">
+                            <div class="experience-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div>
+                                <h3 class="experience-title"><%= exp.title %></h3>
+                                <p class="experience-company"><%= exp.company %></p>
+                                <span class="experience-badge"><%= exp.partnership %></span>
+                            </div>
+                        </div>
+                        <div class="experience-meta">
+                            <p class="experience-period"><%= exp.period %></p>
+                            <span class="experience-location">
+                                <i class="fas fa-map-marker-alt"></i> <%= exp.location %>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="experience-body">
+                        <h4>Key Responsibilities & Achievements</h4>
+                        <ul class="achievement-list">
+                            <% exp.achievements.forEach(achievement => { %>
+                                <li><%= achievement %></li>
+                            <% }); %>
+                        </ul>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,22 @@
+<section id="certifications" class="certifications">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Professional Certifications</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="certifications-grid">
+            <% data.certifications.forEach(cert => { %>
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h4 class="cert-name"><%= cert.name %></h4>
+                        <p class="cert-provider"><%= cert.provider %></p>
+                        <span class="cert-category"><%= cert.category %></span>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+    </div>
+</section>

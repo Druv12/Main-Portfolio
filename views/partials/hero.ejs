@@ -1,0 +1,51 @@
+<section id="home" class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="badge">Available for Opportunities</span>
+                <h1 class="hero-title"><%= data.personal.name %></h1>
+                <h2 class="hero-subtitle"><%= data.personal.title %></h2>
+                <p class="hero-description"><%= data.summary %></p>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span><%= data.personal.location %></span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>MCA (Data Science) • 8.0 CGPA</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="mailto:<%= data.personal.email %>" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Get in Touch
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i> Contact Info
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="<%= data.personal.linkedin %>" target="_blank" class="social-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="<%= data.personal.github %>" target="_blank" class="social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:<%= data.personal.email %>" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:<%= data.personal.phone %>" class="social-icon">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="profile-initials">DM</div>
+                    <p class="profile-text">Professional Portfolio</p>
+                    <p class="profile-subtext">Data Science • Analytics • Cloud</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

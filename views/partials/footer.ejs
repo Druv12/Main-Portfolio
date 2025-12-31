@@ -1,0 +1,21 @@
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><%= data.personal.name %></h3>
+                <p><%= data.personal.title %></p>
+                <p class="footer-tagline">Transforming data into actionable insights and building scalable solutions.</p>
+                <div class="footer-social">
+                    <a href="<%= data.personal.linkedin %>" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="<%= data.personal.github %>" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:<%= data.personal.email %>"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:<%= data.personal.phone %>"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 <%= data.personal.name %>. All rights reserved.</p>
+            <p><i class="fas fa-map-marker-alt"></i> <%= data.personal.location %></p>
+        </div>
+    </div>
+</footer>

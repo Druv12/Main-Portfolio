@@ -1,0 +1,20 @@
+﻿{
+  "name": "druv-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Portfolio - Druv Mishra",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Druv Mishra",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

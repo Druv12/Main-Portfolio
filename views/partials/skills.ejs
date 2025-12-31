@@ -1,0 +1,25 @@
+<section id="skills" class="skills">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Technical Capabilities</span>
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="section-divider"></div>
+            <p class="section-description">Comprehensive technical skill set built through academic excellence, hands-on projects, and professional internships</p>
+        </div>
+        <div class="skills-grid">
+            <% data.skills.forEach(category => { %>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon"><%= category.icon %></span>
+                        <h3><%= category.category %></h3>
+                    </div>
+                    <ul class="skill-list">
+                        <% category.items.forEach(skill => { %>
+                            <li><span class="bullet"></span><%= skill %></li>
+                        <% }); %>
+                    </ul>
+                </div>
+            <% }); %>
+        </div>
+    </div>
+</section>
